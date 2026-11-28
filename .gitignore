@@ -1,0 +1,15 @@
+satyacheck/backend/venv/
+satyacheck/frontend/node_modules/
+satyacheck/frontend/dist/
+satyacheck/backend/uploads/
+satyacheck/backend/*.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+.env
+.DS_Store
+*.log
+Thumbs.db

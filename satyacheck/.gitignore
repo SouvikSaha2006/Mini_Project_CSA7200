@@ -1,0 +1,48 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+
+# Secrets — NEVER commit
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Database
+*.db
+*.sqlite3
+satyacheck.db
+
+# Uploads & models (large binary files)
+backend/uploads/
+backend/models/*
+!backend/models/satyacheck_detector_standalone.onnx
+backend/venv/
+
+# Frontend build
+frontend/dist/
+frontend/.cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

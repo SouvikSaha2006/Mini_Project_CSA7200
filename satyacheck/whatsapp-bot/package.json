@@ -1,0 +1,21 @@
+{
+  "name": "satyacheck-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "SatyaCheck WhatsApp verification bot using Twilio",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "twilio": "^5.1.0",
+    "axios": "^1.7.2",
+    "multer": "^1.4.5-lts.1",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
